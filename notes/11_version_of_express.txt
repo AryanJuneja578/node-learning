@@ -1,0 +1,21 @@
+"express": "^5.2.1",
+
+1st->5 (major change )
+    do not update if already on an application 
+    can if entirely new project
+
+
+2nd->2 ( recommended bug fix ) or  (new feature)
+3rd->1 (minor change)
+ 
+
+ ^ 
+ -> automatically upadate latest 4._._ 
+    keep major one as it is 
+
+~ 
+keep major and recommended one as it is 
+4.18._
+update 3rd one only
+
+

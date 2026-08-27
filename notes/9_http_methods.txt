@@ -1,0 +1,17 @@
+
+HTTP methods tell the server **what action the client wants to perform**.
+
+| Method     | Purpose                           | Example                                     |
+| ---------- | --------------------------------- | ------------------------------------------- |
+| **GET**    | Retrieve data                     | `GET /users/5` → Get user 5                 |
+| **POST**   | Mutate/send new data              | `POST /users` → Create a new user           |
+| **PUT**    | Replace/update an entire resource | `PUT /users/5` → Replace user 5             |
+| **PATCH**  | Partially update a resource       | `PATCH /users/5` → Change only user's email |
+| **DELETE** | Delete a resource                 | `DELETE /users/5` → Delete user 5           |
+
+
+GET     /users/5  → "Show me user 5"
+POST    /users    → "Create a user"
+PUT     /users/5  → "Replace user 5"
+PATCH   /users/5  → "Modify part of user 5"
+DELETE  /users/5  → "Delete user 5"
